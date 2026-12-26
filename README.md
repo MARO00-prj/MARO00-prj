@@ -6,6 +6,8 @@ I build AI products end to end: the model, the backend and the interface people 
 
 **[Portfolio](https://portfolio-iota-bice-nvg9v989rz.vercel.app/)** | **[LinkedIn](https://www.linkedin.com/in/marwan-kamal-hafez)** | **[Kaggle](https://www.kaggle.com/marwankamalhafez)** | **[Email](mailto:marawankamal382@gmail.com)**
 
+<img src="contributions.svg" alt="My GitHub contributions in the last 12 months, drawn as a neural network" width="100%">
+
 ## Projects
 
 | Project | What it does | Built with |
